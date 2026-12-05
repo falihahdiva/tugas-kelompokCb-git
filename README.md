@@ -17,9 +17,3 @@ NPM: 10126633
 Kelas: 1KA01
 Jurusan: Sistem Informasi
 Github: @adeyodeyyy
-
-Siska Ananda
-NPM : 10126590
-Kelas : 1KA01
-Jurusan : Sistem Informasi
-Github : anandasiska
